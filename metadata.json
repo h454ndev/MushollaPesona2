@@ -1,0 +1,7 @@
+{
+  "name": "Musholla Pesona 2 - Portal Jemaah",
+  "description": "Aplikasi informasi jemaah terpadu untuk Musholla Pesona 2, mencakup jadwal sholat, kegiatan, album dokumentasi, dan laporan kas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
